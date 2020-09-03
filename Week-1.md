@@ -1,11 +1,11 @@
 # Daily Standup
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Moied Chekeni
+**Ik heb de vragenlijst gemaakt en de wordsjabloon.**
 
-**Wat ga je vandaag doen?**
+**Groepsversie maken van vragenlijst en wordsjabloon.**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen.**
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
