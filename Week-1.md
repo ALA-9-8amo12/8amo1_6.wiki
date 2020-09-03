@@ -7,6 +7,13 @@
 
 **Ik verwacht geen obstakels/problemen.**
 
+## Jazzly Geyteman
+**Sinds de laatse keer heb ik heb de vragenlijst gemaakt en het wordsjabloon**
+
+**Vandaag maken we de groepsversie compleet!**
+
+**Ik verwacht geen opstakels/problemen**
+
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
