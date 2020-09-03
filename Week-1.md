@@ -1,9 +1,9 @@
 # Daily Standup
 
 ## Moied Chekeni
-**Ik heb de vragenlijst gemaakt en de wordsjabloon.**
+**Sinds de laatse keer heb ik heb de vragenlijst gemaakt en de wordsjabloon.**
 
-**Groepsversie maken van vragenlijst en wordsjabloon.**
+** Vandaag gaan we de Groepsversie maken van vragenlijst en wordsjabloon.**
 
 **Ik verwacht geen obstakels/problemen.**
 
