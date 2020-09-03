@@ -14,12 +14,15 @@
 
 **Ik verwacht geen opstakels/problemen**
 
-## Naam
+## Eloy Maddamin
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb de vragenlijst en de wordsjabloon gemaakt.
 
 **Wat ga je vandaag doen?**
+Vandaag gaan we werken aan de groepsversie voor de vragenlijst en het wordsjabloon.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen opstakels/problemen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
