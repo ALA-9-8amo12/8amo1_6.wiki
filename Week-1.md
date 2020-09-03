@@ -3,7 +3,7 @@
 ## Moied Chekeni
 **Sinds de laatse keer heb ik heb de vragenlijst gemaakt en de wordsjabloon.**
 
-** Vandaag gaan we de Groepsversie maken van vragenlijst en wordsjabloon.**
+**Vandaag gaan we de Groepsversie maken van vragenlijst en wordsjabloon.**
 
 **Ik verwacht geen obstakels/problemen.**
 
