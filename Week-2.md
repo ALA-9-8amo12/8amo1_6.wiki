@@ -2,7 +2,7 @@
 # Moied Chekeni
 **Sinds de vorige stand-up heb ik de interview gehad daardoor heb ik de antwoorden van de vragen genoteerd en ik was begonnen met de behoefteanalyse.**
 
-**Vandaag probeer ik de behoefteanalyse af te krijgen*
+**Vandaag probeer ik de behoefteanalyse af te krijgen**
 
 **Ik verwacht geen obstakels/problemen.**
 
