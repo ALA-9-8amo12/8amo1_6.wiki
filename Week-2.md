@@ -1,10 +1,10 @@
 # Dinsdag
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Moied Chekeni
+**Sinds de vorige stand-up heb ik de interview gehad daardoor heb ik de antwoorden van de vragen genoteerd en ik was begonnen met de behoefteanalyse.**
 
-**Wat ga je vandaag doen?**
+**Vandaag probeer ik de behoefteanalyse af te krijgen*
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen.**
 
 
 # Eloy
