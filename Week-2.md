@@ -46,12 +46,12 @@ Vandaag ga ik werken aan plan van aanpak.
 Ik verwacht geen obstakels
 
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Moied Chekeni
+**Sinds de vorige stand-up heb ik de behoefteanalyse afgemaakt.*
 
-**Wat ga je vandaag doen?**
+**Wat ik vandaag ga doen is de plan van aanpak maken.**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen.**
 
 
 # Naam
