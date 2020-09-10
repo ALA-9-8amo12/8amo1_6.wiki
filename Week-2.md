@@ -32,14 +32,17 @@ Ik verwacht geen obstakels/problemen
 # Donderdag
 # Eloy
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 Ik heb vorige week de behoeft analyse afgemaakt.
 
 
 **Wat ga je vandaag doen?**
+
 Vandaag ga ik werken aan plan van aanpak.
 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 Ik verwacht geen obstakels
 
 
