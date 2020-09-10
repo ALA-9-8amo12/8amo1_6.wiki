@@ -47,7 +47,7 @@ Ik verwacht geen obstakels
 
 
 # Moied Chekeni
-**Sinds de vorige stand-up heb ik de behoefteanalyse afgemaakt.*
+**Sinds de vorige stand-up heb ik de behoefteanalyse afgemaakt.**
 
 **Wat ik vandaag ga doen is de plan van aanpak maken.**
 
