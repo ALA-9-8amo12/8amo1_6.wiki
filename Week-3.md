@@ -12,6 +12,7 @@ Vandaag ga gaan we als je groepje de groepsversie van plan van aanpak maken
 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 Dat 2 personen niet opkomen dagen waardoor we de groepsversie niet kunnen maken
 
 
