@@ -16,12 +16,12 @@ Vandaag ga gaan we als je groepje de groepsversie van plan van aanpak maken
 Dat 2 personen niet opkomen dagen waardoor we de groepsversie niet kunnen maken
 
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Moied Chekeni
+**Sinds de vorige stand-up heb ik de individuele versie afgemaakt van de plan van aanpak.**
 
-**Wat ga je vandaag doen? **
+**We gaan vandaag de groepsversie maken van de plan van aanpak.**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Dat we de groepsversie niet kunnen maken omdat niet iedereen wat ingeleverd heeft.**
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
