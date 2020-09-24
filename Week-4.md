@@ -56,12 +56,12 @@ Vandaag ga ik de groepsversie maken en begin maken aan het technisch ontwerp
 Ik verwacht geen obstakels
 
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Moied Chekeni
+**Sinds de vorige stand-up ben ik begonnen met het functioneel ontwerp individuele versie ik ben daar bijna klaar mee. **
 
-**Wat ga je vandaag doen? **
+**Wat ik vandaag doen is het functioneel ontwerp afmaken en beginnen met de groepsversie daarvan.**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen.**
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
