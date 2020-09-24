@@ -21,7 +21,7 @@ Ik verwacht geen obstakels
 
 **Wat ik vandaag ga doen is beginnen met het functioneel ontwerp individuele versie.**
 
-**Ik verwacht geen obstakels/problemen. **
+**Ik verwacht geen obstakels/problemen.**
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
