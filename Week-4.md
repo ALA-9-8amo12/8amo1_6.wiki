@@ -57,7 +57,7 @@ Ik verwacht geen obstakels
 
 
 # Moied Chekeni
-**Sinds de vorige stand-up ben ik begonnen met het functioneel ontwerp individuele versie ik ben daar bijna klaar mee. **
+**Sinds de vorige stand-up ben ik begonnen met het functioneel ontwerp individuele versie ik ben daar bijna klaar mee.**
 
 **Wat ik vandaag doen is het functioneel ontwerp afmaken en beginnen met de groepsversie daarvan.**
 
