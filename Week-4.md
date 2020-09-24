@@ -40,12 +40,21 @@ Ik verwacht geen obstakels
 
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Eloy
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+Vorige week heb ik de individuele versie van het functioneel ontwerp gemaakt
+
+
+**Wat ga je vandaag doen?**
+
+Vandaag ga ik de groepsversie maken en begin maken aan het technisch ontwerp
+
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht geen obstakels
+
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
