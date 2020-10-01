@@ -1,11 +1,17 @@
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Eloy
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+Vorige week heb ik het technisch ontwerp afgerond
+
+**Wat ga je vandaag doen?**
+
+Vandaag ga ik met mijn groepje de groepsversie van het technisch ontwerp afmaken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht geen obstakels
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
