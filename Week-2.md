@@ -21,12 +21,12 @@ Vandaag ga ik verder met de behoefte analyse en probeer ik het af te krijgen
 Ik verwacht geen obstakels/problemen
 
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Jazzly
+**Ik heb mijn achterstanden weggewerkt**
 
-**Wat ga je vandaag doen?**
+**Verder met de laatste achterstanden**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen.**
 
 
 # Donderdag
@@ -54,9 +54,9 @@ Ik verwacht geen obstakels
 **Ik verwacht geen obstakels/problemen.**
 
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Jazzly
+**Ik heb mijn achterstanden weggewerkt**
 
-**Wat ga je vandaag doen?**
+**Verder met de laatste achterstanden**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen.**
