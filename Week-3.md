@@ -23,12 +23,12 @@ Dat 2 personen niet opkomen dagen waardoor we de groepsversie niet kunnen maken
 
 **Dat we de groepsversie niet kunnen maken omdat niet iedereen wat ingeleverd heeft.**
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Jazzly
+**Ik heb mijn achterstanden nog verder weggewerkt**
 
-**Wat ga je vandaag doen? **
+**Verder met de laatste achterstanden**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen.**
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
