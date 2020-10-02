@@ -23,12 +23,12 @@ Ik verwacht geen obstakels
 
 **Ik verwacht geen obstakels/problemen.**
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Jazzly
+**Sinds de vorige standup ben ik begonnen met de groepsversie **
 
-**Wat ga je vandaag doen? **
+**Ik ga verder met de groepsversie zodat bijna bij loop **
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen opstakels of problemen**
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
@@ -63,12 +63,12 @@ Ik verwacht geen obstakels
 
 **Ik verwacht geen obstakels/problemen.**
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Jazzly
+**Ik loop nog maar 1 week achter dit is bijna weggewerkt **
 
-**Wat ga je vandaag doen? **
+**Ik zorg er voor dat ik bij loop vandaag **
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen opstakels of problemen**
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
