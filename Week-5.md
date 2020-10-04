@@ -16,7 +16,7 @@ Ik verwacht geen obstakels
 # Moied Chekeni
 **Sinds de vorige stand-up heb ik het technische ontwerp afgemaakt.**
 
-**Vandaag gaan we de groepsversie van het technische ontwerp maken. **
+**Vandaag gaan we de groepsversie van het technische ontwerp maken.**
 
 **Ik verwacht geen obstakels/problemen**
 
