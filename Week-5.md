@@ -13,12 +13,12 @@ Vandaag ga ik met mijn groepje de groepsversie van het technisch ontwerp afmaken
 
 Ik verwacht geen obstakels
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Moied Chekeni
+**Sinds de vorige stand-up heb ik het technische ontwerp afgemaakt.**
 
-**Wat ga je vandaag doen? **
+**Vandaag gaan we de groepsversie van het technische ontwerp maken. **
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen**
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
