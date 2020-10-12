@@ -16,12 +16,12 @@ groepsversie van het technisch ontwerp afmaken en start maken aan ontwikkelomgev
 ik verwacht geen obstakels
 
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Moied Chekeni 
+**Sinds de vorige stand-up zijn we begonnen met het maken van het technische ontwerp groepsversie. **
 
-**Wat ga je vandaag doen? **
+**Wat we vandaag gaan doen is het afmaken van het technische ontwerp.**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen. **
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
@@ -56,12 +56,12 @@ Groepsversie van het technisch ontwerp afmaken en start maken aan ontwikkelomgev
 Nee ik verwacht geen obstakels
 
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Moied Chekeni 
+**Wat wij sinds de vorige stand-up hebben gedaan is het technische ontwerp groepsversie afgemaakt.**
 
-**Wat ga je vandaag doen? **
+**Wat ik vandaag ga doen is beginnen met het maken van de individuele versie van de ontwikkelomgeving en gelijk daarna de groepsversie maken.**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht geen obstakels/problemen. **
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
