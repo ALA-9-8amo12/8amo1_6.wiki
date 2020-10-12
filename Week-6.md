@@ -17,11 +17,11 @@ ik verwacht geen obstakels
 
 
 # Moied Chekeni 
-**Sinds de vorige stand-up zijn we begonnen met het maken van het technische ontwerp groepsversie. **
+**Sinds de vorige stand-up zijn we begonnen met het maken van het technische ontwerp groepsversie.**
 
 **Wat we vandaag gaan doen is het afmaken van het technische ontwerp.**
 
-**Ik verwacht geen obstakels/problemen. **
+**Ik verwacht geen obstakels/problemen.**
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
@@ -61,7 +61,7 @@ Nee ik verwacht geen obstakels
 
 **Wat ik vandaag ga doen is beginnen met het maken van de individuele versie van de ontwikkelomgeving en gelijk daarna de groepsversie maken.**
 
-**Ik verwacht geen obstakels/problemen. **
+**Ik verwacht geen obstakels/problemen.**
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
