@@ -16,12 +16,14 @@ Ik verwacht geen obstakels
 
 **Ik verwacht geen obstakels/problemen.**
 
-## Naam
+## Jazzly
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+De achterstanden weg gewerkt
 **Wat ga je vandaag doen?**
+kijken naar de verschillende soorten codes om me er in te komen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik ben niet erg goed in java, dus moet nog wel oefenen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
