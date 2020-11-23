@@ -14,9 +14,11 @@ Ik verwacht geen obstakels m
 Bezig geweest met de app.
 
 **Wat ga je vandaag doen?**
+
 Beginnen met de firebase van de app.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 Ik verwacht denk ik wel obstakels maar dat kan met goed opzoeken minder worden.
 
 ## Naam
