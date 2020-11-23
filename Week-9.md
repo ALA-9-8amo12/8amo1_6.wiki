@@ -11,7 +11,7 @@ Ik verwacht geen obstakels m
 
 ## Moied Chekeni 
 **Wat heb je sinds de vorige stand-up gedaan?**
-Bezig geweest met de app
+Bezig geweest met de app.
 
 **Wat ga je vandaag doen?**
 Beginnen met de firebase van de app.
