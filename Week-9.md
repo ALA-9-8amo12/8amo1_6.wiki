@@ -20,7 +20,7 @@ Beginnen met de firebase database.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-Ik verwacht denk ik wel obstakels maar dat kan met goed opzoeken minder worden.
+Ik verwacht denk ik wel obstakels maar dat kan met goed opzoeken op het internet minder worden.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
