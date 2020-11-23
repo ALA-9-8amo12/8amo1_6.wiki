@@ -16,7 +16,7 @@ Bezig geweest met de app.
 
 **Wat ga je vandaag doen?**
 
-Beginnen met de firebase van de app.
+Beginnen met de firebase database.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
