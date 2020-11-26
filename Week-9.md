@@ -86,12 +86,18 @@ Verder werken aan het JSON bestand, meer data invullen en beginnetje maken aan o
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht obstakels bij het weergeven van de data in de app, mijn team kan me daarbij helpen
 
-## Naam
+## Moied Chekeni 
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Verder gewerkt gaan de firebase.  
 
 **Wat ga je vandaag doen?**
 
+Verder werken met de firebase
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht denk ik wel obstakels maar dat kan met goed opzoeken op het internet minder worden en door lessen van android terug te bekijken.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
