@@ -9,12 +9,18 @@ Beginnen aan de oefen pagina
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht wel obstakels maar mijn team kan mij helpen
 
-## Naam
+## Moied Chekeni
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Geholpen met de firebase.
 
 **Wat ga je vandaag doen?**
 
+Takenlijst bijwerken en beginnen met de oefen pagina.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht denk ik wel obstakels maar mijn team kan mij daarbij helpen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
