@@ -38,12 +38,15 @@ Ik verwacht denk ik wel obstakels maar mijn team kan mij daarbij helpen.
 
 
 # Dinsdag
-## Naam
+## Eloy
 **Wat heb je sinds de vorige stand-up gedaan?**
+Gewerkt aan de oefen pagina en geprobeerd dat te laten zien uit de firebase database
 
 **Wat ga je vandaag doen?**
+Verder werken aan de oefen pagina
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik zie geen obstakels
 
 ## Moied Chekeni 
 **Wat heb je sinds de vorige stand-up gedaan?**
