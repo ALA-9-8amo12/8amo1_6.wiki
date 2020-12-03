@@ -84,12 +84,18 @@ Ik verwacht denk ik wel obstakels maar mijn team kan mij daarbij helpen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Moied Chekeni 
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Gewerkt aan de oefen pagina.
 
 **Wat ga je vandaag doen?**
 
+Dummbie categorie maken met plaatjes en woorden.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht denk ik wel obstakels maar mijn team kan mij daarbij helpen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
