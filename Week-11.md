@@ -13,7 +13,7 @@ Bezig geweest met een dummbie categorie die plaatjes en woorden moet bevatten.
 
 **Wat ga je vandaag doen?**
 
-Takenlijst bijwerken en verder waar ik mee bezig was
+Takenlijst bijwerken en verder waar ik mee bezig was.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -49,7 +49,7 @@ Verder gewerkt aan de dummbie categorie scherm.
 
 **Wat ga je vandaag doen?**
 
-Beginnen aan de speel scherm
+Beginnen aan de speel scherm.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
