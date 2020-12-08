@@ -49,7 +49,7 @@ Verder gewerkt aan de dummbie categorie scherm.
 
 **Wat ga je vandaag doen?**
 
-Beginnen aan de speel scherm.
+De laatste dingen voor de categorie scherm doen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
